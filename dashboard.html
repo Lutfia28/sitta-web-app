@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard SITTA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="nav-left">
+        <a href="stok.html">Informasi Bahan Ajar</a>
+        <a href="tracking.html">Tracking Pengiriman</a>
+
+        <div class="dropdown">
+            <button class="dropbtn">Laporan ▾</button>
+            <div class="dropdown-content">
+                <a href="#">Monitoring Progress DO Bahan Ajar</a>
+                <a href="#">Rekap Bahan Ajar</a>
+            </div>
+        </div>
+
+        <a href="#">Histori Transaksi Bahan Ajar</a>
+    </div>
+
+    <div class="nav-right">
+        <a href="#" onclick="logout()">Logout</a>
+    </div>
+</div>
+
+<!-- CONTENT -->
+<div class="container">
+    <h2>Dashboard Aplikasi SITTA</h2>
+    <p id="greeting"></p>
+
+    <!-- MENU UTAMA -->
+    <div class="menu-grid">
+
+        <div class="menu-card" onclick="location.href='stok.html'">
+            📚
+            <h4>Informasi Bahan Ajar</h4>
+        </div>
+
+        <div class="menu-card" onclick="location.href='tracking.html'">
+            🚚
+            <h4>Tracking Pengiriman</h4>
+        </div>
+
+        <div class="menu-card">
+            📊
+            <h4>Laporan</h4>
+        </div>
+
+        <div class="menu-card">
+            🕘
+            <h4>Histori Transaksi</h4>
+        </div>
+
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

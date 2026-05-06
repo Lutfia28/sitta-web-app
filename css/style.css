@@ -1,0 +1,270 @@
+
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ================= LOGIN ================= */
+body {
+    margin: 0;
+}
+
+.login-page {
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+}
+
+.login-wrapper {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: white;
+    padding: 35px;
+    width: 340px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* LINK LOGIN */
+.login-links {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.login-links a {
+    font-size: 13px;
+    color: #3498db;
+    text-decoration: none;
+}
+
+.login-links a:hover {
+    text-decoration: underline;
+}
+
+/* ================= GLOBAL ================= */
+.container {
+    padding: 25px;
+    background: #f5f6fa;
+    min-height: 100vh;
+}
+
+/*=================INPUT ======================*/
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    background: #3498db;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background: #2c3e50;
+    padding: 12px 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+}
+
+/* DROPDOWN */
+.dropdown {
+    position: relative;
+}
+
+.dropbtn {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: white;
+    min-width: 220px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+    color: black;
+}
+
+.dropdown-content a:hover {
+    background: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* ================= DASHBOARD ================= */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.menu-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 35px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.menu-card h4 {
+    margin-top: 12px;
+    font-size: 16px;
+    color: #333;
+}
+
+.menu-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* ================= STOK ================= */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;          
+    object-fit: cover;      
+    border-radius: 8px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* ================ DETAIL ==================*/
+.detail-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+.detail-img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.detail-item {
+    margin-bottom: 10px;
+}
+
+.detail-item label {
+    font-size: 12px;
+    color: gray;
+}
+
+.detail-item div {
+    background: #f1f1f1;
+    padding: 8px;
+    border-radius: 6px;
+    margin-top: 3px;
+}
+
+/* ================= TRACKING ================= */
+.tracking-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* garis timeline */
+.timeline {
+    border-left: 3px solid #3498db;
+    padding-left: 25px;
+    margin-top: 15px;
+}
+
+/* item timeline */
+.timeline-item {
+    margin-bottom: 15px;
+    position: relative;
+}
+
+/* bulatan */
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -17px; 
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    background: #3498db;
+    border-radius: 50%;
+}
+
+/* waktu */
+.timeline-time {
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 3px;
+}
+
+/* teks */
+.timeline-text {
+    font-size: 14px;
+}
+
